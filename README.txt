@@ -1,5 +1,9 @@
 HOW TO RUN EACH PROGRAM (VS Code)
 
+*Name:* Chaitanya Gautam  
+*Course:* MCA — GLA University, Mathura  
+
+
 P01-P07 (plain HTML/CSS/JS):
   File > Open Folder > select the program folder
   Right-click index.html > Open with Live Server
