@@ -1,0 +1,43 @@
+:root {
+    --outer-color: red;
+    --middle-color: cyan;
+    --inner-color: lime;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.circle {
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Outer circle: Radius 30px */
+.c3 {
+    width: 60px;
+    height: 60px;
+    background: var(--outer-color);
+}
+
+/* Middle circle: Radius 20px */
+.c2 {
+    width: 40px;
+    height: 40px;
+    background: var(--middle-color);
+}
+
+/* Inner circle: Radius 10px */
+.c1 {
+    width: 20px;
+    height: 20px;
+    background: var(--inner-color);
+}
